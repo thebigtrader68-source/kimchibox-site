@@ -27,11 +27,12 @@ kimchibox-site/
 | Section | Contents |
 |---|---|
 | Hero | Official KB KIMCHIBOX logo, "Fresh Korean Flavors, Your Way", **Starting at ₱99 · Free Delivery for Group Pre-Orders**, `Order Now` (→ #order) + `Watch Video` (modal, youtu.be/jE2v4Z6zrh4), Meat Lover's Bibimbap ₱129 circle photo |
-| About & Concept | Storefront day & night photos, 4 highlight cards (chef-free consistent taste, free group delivery, clean grab-and-go packaging, ready in minutes), 3-step concept |
+| About & Concept | Smiling female & male staff in red-and-white KB KIMCHIBOX uniforms + "Friendly Team · Consistent Taste" story card, 4 highlight cards (chef-free consistent taste, free group delivery, clean grab-and-go packaging, ready in minutes), 3-step concept |
+| Store Models | 3 cards: 01 Grab & Go Kiosk, 02 Convenience Storefront (storefront-day.jpg), 03 Central Delivery Hub |
 | 2-Minute Intro | Embedded YouTube `jE2v4Z6zrh4` + "Why KIMCHIBOX Express?" checklist |
 | Menu (tabs) | ① Kimchi Fried Rice ₱99 + 6 add-on toppings (+₱20 ~ +₱50) and 3-compartment bento ② Fresh Kimbap: Classic Veggie ₱99 / Tuna Mayo ₱119 / Spam & Cheese ₱129 / Pork Bulgogi ₱139 / Tonkatsu ₱139 ③ Signature Bowls: Meat Lover's Bibimbap (1000 ml) ₱129. No Jajang / Curry items. Downloadable **Menu Poster** (`assets/img/menu-poster.png`) |
-| Gallery | All 9 brand & packaging photos in a full-width mosaic with lightbox (prev/next) |
-| Order & QR | Official QR code, 3 order steps, **Group Pre-Order (Free Delivery)** → `https://www.kimchiboxexpress.com/order-form`, QR download |
+| Gallery | 10 photos: smiling staff team, the 3 store models, bento boxes, bag, bibimbap, kimbap in a mosaic with lightbox (prev/next) |
+| Order & QR | Official QR code (`qr-order.jpg`, links to the Google order form), 3 order steps, **Group Pre-Order (Free Delivery)** → `https://docs.google.com/forms/d/e/1FAIpQLSdKvu_EqyWJMI_u9c1Uv706XXbiXgxENoVeCw3m5gdzbQ77Xw/viewform`, QR download |
 | Contact & Delivery | Group pre-orders, delivery areas (BGC · Pasay · Ortigas next), order form link |
 | Footer | Logo, quick links, downloads, © line |
 
@@ -67,5 +68,6 @@ python3 -m http.server 8000
   static site replaces that Google Site at the same domain, the `/order-form` path must be re-created (or the
   links in `index.html` — search for `order-form`, 4 links — pointed at the new form URL).
 - The YouTube video is embedded from `https://www.youtube.com/embed/jE2v4Z6zrh4` (unlisted).
-- The QR code image (`assets/img/qr-order.jpg`) is the user's official QR (links to the order form).
+- The QR code image (`assets/img/qr-order.jpg`) is the official working QR — it opens the Google order form
+  above directly (decoded and verified).
 - All prices are in Philippine pesos (₱).
