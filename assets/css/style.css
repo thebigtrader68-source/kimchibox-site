@@ -613,24 +613,6 @@ button { font-family: inherit; }
 
 .dish-cta { margin-top: 4px; }
 
-/* Menu extra band (3-compartment bento) */
-.dish-extra {
-  margin-top: clamp(30px, 3.8vw, 56px);
-  display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(20px, 2.6vw, 40px); align-items: stretch;
-}
-.dish-extra-photo { margin: 0; border-radius: var(--radius-lg); overflow: hidden; background: var(--bg-warm); min-height: 280px; position: relative; box-shadow: var(--shadow-md); }
-.dish-extra-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.dish-extra-copy {
-  border-radius: var(--radius-lg); background: var(--bg-soft); border: 1px solid var(--line);
-  padding: clamp(26px, 3vw, 44px); display: flex; flex-direction: column; justify-content: center;
-}
-.dish-extra-copy h4 {
-  font-family: var(--font-head); font-weight: 700; text-transform: uppercase;
-  font-size: clamp(1.6rem, 2.3vw, 2.2rem); line-height: 1.02; color: var(--ink); margin: 0 0 12px;
-}
-.dish-extra-copy p { margin: 0 0 18px; color: var(--body); }
-.dish-extra-copy .mini-price { font-family: var(--font-head); font-weight: 800; font-size: 1.8rem; color: var(--crimson); line-height: 1; }
-
 /* Kimbap list */
 .kimbap-list { list-style: none; margin: 6px 0 26px; padding: 0; }
 .kimbap-list li { display: flex; align-items: baseline; gap: 14px; padding: 16px 0; border-bottom: 1px dashed var(--line-strong); }
@@ -925,8 +907,6 @@ button { font-family: inherit; }
   .dish { grid-template-columns: 1fr; }
   .dish-photo { max-width: 720px; }
   .dish-photo.is-square { max-width: 560px; }
-  .dish-extra { grid-template-columns: 1fr; }
-  .dish-extra-photo { min-height: 260px; aspect-ratio: 16 / 9; }
 
   .poster-card { grid-template-columns: 1fr; }
   .poster-thumb { max-width: 400px; margin-inline: auto; }

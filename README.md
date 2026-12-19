@@ -30,8 +30,8 @@ kimchibox-site/
 | About & Concept | Smiling female & male staff in red-and-white KB KIMCHIBOX uniforms + "Friendly Team · Consistent Taste" story card, 4 highlight cards (chef-free consistent taste, free group delivery, clean grab-and-go packaging, ready in minutes), 3-step concept |
 | Store Models | 3 cards: 01 Grab & Go Kiosk, 02 Convenience Storefront (storefront-day.jpg), 03 Central Delivery Hub |
 | 2-Minute Intro | Embedded YouTube `jE2v4Z6zrh4` + "Why KIMCHIBOX Express?" checklist |
-| Menu (tabs) | ① Kimchi Fried Rice ₱99 + 6 add-on toppings (+₱20 ~ +₱50) and 3-compartment bento ② Fresh Kimbap: Classic Veggie ₱99 / Tuna Mayo ₱119 / Spam & Cheese ₱129 / Pork Bulgogi ₱139 / Tonkatsu ₱139 ③ Signature Bowls: Meat Lover's Bibimbap (1000 ml) ₱129. No Jajang / Curry items. Downloadable **Menu Poster** (`assets/img/menu-poster.png`) |
-| Gallery | 10 photos: smiling staff team, the 3 store models, bento boxes, bag, bibimbap, kimbap in a mosaic with lightbox (prev/next) |
+| Menu (tabs) | ① Kimchi Fried Rice ₱99 in the white paper KB bento box + 6 add-on toppings (+₱20 ~ +₱50) ② Fresh Kimbap: Classic Veggie ₱99 / Tuna Mayo ₱119 / Spam & Cheese ₱129 / Pork Bulgogi ₱139 / Tonkatsu ₱139 ③ Signature Bowls: Meat Lover's Bibimbap (1000 ml) ₱129. No Jajang / Curry items. Downloadable **Menu Poster** (`assets/img/menu-poster.png`) |
+| Gallery | 9 photos: smiling staff team, the 3 store models, white paper bento box (open & closed), carrier bag, bibimbap, kimbap in a mosaic with lightbox (prev/next) |
 | Order & QR | Official QR code (`qr-order.jpg`, links to the Google order form), 3 order steps, **Group Pre-Order (Free Delivery)** → `https://docs.google.com/forms/d/e/1FAIpQLSdKvu_EqyWJMI_u9c1Uv706XXbiXgxENoVeCw3m5gdzbQ77Xw/viewform`, QR download |
 | Contact & Delivery | Group pre-orders, delivery areas (BGC · Pasay · Ortigas next), order form link |
 | Footer | Logo, quick links, downloads, © line |
