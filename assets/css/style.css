@@ -95,7 +95,7 @@
   --max: 1440px;
   --max-wide: 1680px;
   --gutter: clamp(20px, 4vw, 56px);
-  --header-h: 86px;
+  --header-h: 90px;
 
   --font-head: 'Barlow Condensed', 'Arial Narrow', 'Helvetica Neue', Impact, sans-serif;
   --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
@@ -246,7 +246,7 @@ button { font-family: inherit; }
   min-height: var(--header-h);
 }
 .brand { display: inline-flex; align-items: center; flex: none; text-decoration: none; }
-.brand img { height: 60px; width: auto; display: block; }
+.brand img { height: 64px; width: auto; display: block; }
 .nav { margin-inline: auto; }
 .nav-list { display: flex; align-items: center; gap: clamp(16px, 2.4vw, 40px); list-style: none; margin: 0; padding: 0; }
 .nav-list a {
@@ -876,7 +876,7 @@ button { font-family: inherit; }
 
 @media (max-width: 1023px) {
   :root { --header-h: 76px; }
-  .brand img { height: 52px; }
+  .brand img { height: 50px; }
   .nav-toggle { display: inline-flex; }
   .nav {
     position: absolute; left: 0; right: 0; top: 100%;
